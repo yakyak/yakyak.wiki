@@ -5,7 +5,7 @@ Please see the [read me](https://github.com/yakyak/yakyak/blob/master/README.md)
 
 # macOS #
 
-Install with [Homebrew](http://brew.sh/)
+Install with [Homebrew](http://brew.sh/):
 
 ```
 brew tap caskroom/cask
