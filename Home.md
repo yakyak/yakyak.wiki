@@ -3,6 +3,15 @@ Welcome to the YakYak wiki!
 # Installation #
 Please see the [read me](https://github.com/yakyak/yakyak/blob/master/README.md).
 
+# macOS #
+
+Install with [Homebrew](http://brew.sh/)
+
+```
+brew tap caskroom/cask
+brew cask install yakyak
+```
+
 # Linux #
 ## Add to Application Menu ##
 To have the program auto start add a ".desktop" file like the to your `~/.config/autostart` directory. You can make one like the following and place it in /usr/share/applications to have it show up in your "desktop environment" menus (Gnome, Unity, KDE).
