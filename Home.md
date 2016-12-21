@@ -42,6 +42,11 @@ To have it auto start when you log in run
 cd ~/.config/autostart/
 ln -s /usr/share/applications/YakYak.desktop
 ```
+## Archlinux ##
+Install and get more emoji
+```
+yaourt -S yakyak-git emojione-color-font
+```
 
 # Developers
 
