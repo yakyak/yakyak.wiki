@@ -93,6 +93,10 @@ yaourt -S yakyak-git emojione-color-font
 
 ## Developers ##
 
+### Contributing ###
+
+See the [Contributing](Contributing) page for more information.
+
 ### Debugging :bug: ###
 
 #### UI / Frontend ####
