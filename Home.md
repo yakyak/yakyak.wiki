@@ -1,16 +1,26 @@
 # Welcome to the YakYak wiki! #
 
-## Table of Contents ## 
+## Table of Contents ##
 
-- [Installation](#installation)
-- [](#)
-- [](#)
-- [](#)
+[Installation](#installation)
+  * [Mac OS X](#mac-os-x)
+  * [Windows](#windows)
+  * [Linux](#linux)
+
+[Colored Emoji](#colored-emoji)
+  * [Mac OS X](#mac-os-x--)
+  * [Windows](#windows-checkered-flag)
+  * [Linux](#linux-penguin)
+
+[Developers](#developers)
+  * [Debugging](#debugging-bug)
+    * [UI / Frontend](#ui--frontend)
+    * [Server Side](#server-side)
 
 ## Installation ##
 Please see the [read me](https://github.com/yakyak/yakyak/blob/master/README.md).
 
-## macOS ##
+## Mac OS X ##
 
 Install with [Homebrew](http://brew.sh/):
 
@@ -19,7 +29,13 @@ brew tap caskroom/cask
 brew cask install yakyak
 ```
 
+## Windows ##
+
+Unpack the latest release downloaded from the [release page](https://github.com/yakyak/yakyak/release) and run `YakYak.exe`
+
 ## Linux ##
+
+Unpack the latest release downloaded from the [release page](https://github.com/yakyak/yakyak/release) and run `yakyak`
 
 ### Add to Application Menu ###
 
@@ -53,13 +69,13 @@ ln -s /usr/share/applications/YakYak.desktop
 ```
 ## Colored Emoji 👒 🎩 🙉 💟 🥇👍 ##
 
-### Windows :checkered_flag: ###
-
-Colored emoji are only supported in Windows 8.1 and above, try installing [NotoColorEmoji](https://www.google.com/get/noto/help/install/)
-
 ### Mac OS X 🍎 ### 
 
 Install [NotoColorEmoji](https://www.google.com/get/noto/help/install/) to support color emojis
+
+### Windows :checkered_flag: ###
+
+Colored emoji are only supported in Windows 8.1 and above, try installing [NotoColorEmoji](https://www.google.com/get/noto/help/install/)
 
 ### Linux :penguin: ###
 
