@@ -1,9 +1,16 @@
-Welcome to the YakYak wiki!
+# Welcome to the YakYak wiki! #
 
-# Installation #
+## Table of Contents ## 
+
+- [Installation](#installation)
+- [](#)
+- [](#)
+- [](#)
+
+## Installation ##
 Please see the [read me](https://github.com/yakyak/yakyak/blob/master/README.md).
 
-# macOS #
+## macOS ##
 
 Install with [Homebrew](http://brew.sh/):
 
@@ -12,8 +19,10 @@ brew tap caskroom/cask
 brew cask install yakyak
 ```
 
-# Linux #
-## Add to Application Menu ##
+## Linux ##
+
+### Add to Application Menu ###
+
 To have the program auto start add a ".desktop" file like the to your `~/.config/autostart` directory. You can make one like the following and place it in /usr/share/applications to have it show up in your "desktop environment" menus (Gnome, Unity, KDE).
 
 /usr/share/applications/YakYak.desktop
@@ -35,7 +44,7 @@ Icon=/home/my-username/git/third-party/yakyak/src/icons/atom.icns
 Name[en_US]=YakYak
 ```
 
-## Auto Start ##
+### Auto Start ###
 To have it auto start when you log in run 
 
 ```
@@ -65,11 +74,11 @@ Install and get more emoji
 yaourt -S yakyak-git emojione-color-font
 ```
 
-# Developers #
+## Developers ##
 
-## Debugging :bug: ##
+### Debugging :bug: ###
 
-### UI / Frontend ###
+#### UI / Frontend ####
 
 - Open the main window
 - Click on YakYak menu item
@@ -77,7 +86,7 @@ yaourt -S yakyak-git emojione-color-font
 
 Debug as a web page in chrome by: introducing breakpoints in the code, ``console.log`` and ``alert("some relevant message")``
 
-### Server Side ###
+#### Server Side ####
 
 - Start by running YakYak via command line (see below)
 - Add verbose messages and log it to the console with ``console.log``
