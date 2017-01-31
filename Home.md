@@ -70,7 +70,7 @@ ln -s /usr/share/applications/YakYak.desktop
 ```
 ## Colored Emoji 👒 🎩 🙉 💟 🥇👍 ##
 
-### Mac OS X 🍎 ### 
+### Mac OS X 🍎 ###
 
 Install [NotoColorEmoji](https://www.google.com/get/noto/help/install/) to support color emojis
 
