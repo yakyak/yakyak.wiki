@@ -13,6 +13,7 @@
   * [Linux](#linux-penguin)
 
 [Developers](#developers)
+  * [Contributing](Contributing)
   * [Debugging](#debugging-bug)
     * [UI / Frontend](#ui--frontend)
     * [Server Side](#server-side)
