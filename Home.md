@@ -3,9 +3,7 @@
 ## Table of Contents ##
 
 [Installation](#installation)
-  * [Mac OS X](#mac-os-x)
-  * [Windows](#windows)
-  * [Linux](#linux)
+  * [Mac OS X](#mac-os-x-alternative)
 
 [Colored Emoji](#colored-emoji)
   * [Mac OS X](#mac-os-x--)
@@ -19,9 +17,10 @@
     * [Server Side](#server-side)
 
 ## Installation ##
-Please see the [read me](https://github.com/yakyak/yakyak/blob/master/README.md).
 
-## Mac OS X ##
+Please see the [read me](https://github.com/yakyak/yakyak/blob/master/README.md) for how to install in Windows, Mac OS X and Linux. An alternative method for Mac OS X is described below
+
+## Mac OS X (alternative) ##
 
 Install with [Homebrew](http://brew.sh/):
 
@@ -29,14 +28,6 @@ Install with [Homebrew](http://brew.sh/):
 brew tap caskroom/cask
 brew cask install yakyak
 ```
-
-## Windows ##
-
-Unpack the latest release downloaded from the [release page](https://github.com/yakyak/yakyak/release) and run `YakYak.exe`
-
-## Linux ##
-
-Unpack the latest release downloaded from the [release page](https://github.com/yakyak/yakyak/release) and run `yakyak`
 
 ### Add to Application Menu ###
 
