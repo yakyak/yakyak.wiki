@@ -42,17 +42,17 @@ To have it auto start when you log in run
 cd ~/.config/autostart/
 ln -s /usr/share/applications/YakYak.desktop
 ```
-## Colored Emoji ##
+## Colored Emoji 👒 🎩 🙉 💟 🥇👍 ##
 
-### Windows ###
+### Windows :checkered_flag: ###
 
 Colored emoji are only supported in Windows 8.1 and above, try installing [NotoColorEmoji](https://www.google.com/get/noto/help/install/)
 
-### Mac OS X ### 
+### Mac OS X 🍎 ### 
 
 Install [NotoColorEmoji](https://www.google.com/get/noto/help/install/) to support color emojis
 
-### Linux ###
+### Linux :penguin: ###
 
 It should have out of the box support, if there is any problem install `NotoColorEmoji` using guidelines in [googlei18n/noto-emoji#36](https://github.com/googlei18n/noto-emoji/issues/36)
 
@@ -65,9 +65,9 @@ Install and get more emoji
 yaourt -S yakyak-git emojione-color-font
 ```
 
-# Developers
+# Developers #
 
-## Debugging ##
+## Debugging :bug: ##
 
 ### UI / Frontend ###
 
