@@ -39,16 +39,14 @@ To have the program auto start add a ".desktop" file like the to your `~/.config
 
 [Desktop Entry]
 Name=YakYak
-
-Add
 GenericName=YakYak
-Comment=Electron App from git
-Path=/home/my-username/git/third-party/yakyak/
-Exec=electron app
+Comment=Chat client for Google Hangouts
+Path=/usr/share/applications/YakYak
+Exec=/usr/share/applications/YakYak/yakyak
 Terminal=false
 Type=Application
 X-GNOME-Autostart-enabled=true
-Icon=/home/my-username/git/third-party/yakyak/src/icons/atom.icns
+Icon=/usr/share/applications/YakYak/resources/app/icons/yakyak-logo.svg
 Name[en_US]=YakYak
 ```
 
