@@ -41,12 +41,12 @@ To have the program auto start add a ".desktop" file like the to your `~/.config
 Name=YakYak
 GenericName=YakYak
 Comment=Chat client for Google Hangouts
-Path=/usr/share/applications/YakYak
-Exec=/usr/share/applications/YakYak/yakyak
+Path=<path to yakyak install dir for cwd>
+Exec=<path to yakyak executable>
 Terminal=false
 Type=Application
 X-GNOME-Autostart-enabled=true
-Icon=/usr/share/applications/YakYak/resources/app/icons/yakyak-logo.svg
+Icon=<path to logo file, e.g. <yakyak dir>/resources/app/icons/yakyak-logo.svg>
 Name[en_US]=YakYak
 ```
 
