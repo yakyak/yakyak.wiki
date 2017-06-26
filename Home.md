@@ -64,7 +64,10 @@ ln -s /usr/share/applications/YakYak.desktop
 
 Install [NotoColorEmoji](https://www.google.com/get/noto/help/install/) to support color emojis
 
-Homebrew installation method: `brew cask install font-noto-color-emoji`
+Homebrew installation method: 
+```
+brew cask install font-noto-color-emoji
+```
 
 ### Windows :checkered_flag: ###
 
