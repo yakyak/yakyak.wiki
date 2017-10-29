@@ -83,7 +83,7 @@ Specific distribution instructions can be found below.
 
 Install and get more emoji
 ```
-yaourt -S yakyak-git emojione-color-font
+yaourt -S yakyak-git ttf-emojione-color
 ```
 
 ## Developers ##
