@@ -49,6 +49,7 @@ X-GNOME-Autostart-enabled=true
 Icon=<path to logo file, e.g. <yakyak dir>/resources/app/icons/yakyak-logo.svg>
 Name[en_US]=YakYak
 Categories=Network;WebBrowser;
+StartupWMClass=yakyak
 ```
 
 ### Auto Start ###
