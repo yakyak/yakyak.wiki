@@ -67,6 +67,7 @@ Install [NotoColorEmoji](https://www.google.com/get/noto/help/install/) to suppo
 
 Homebrew installation method: 
 ```
+brew tap caskroom/fonts
 brew cask install font-noto-color-emoji
 ```
 
