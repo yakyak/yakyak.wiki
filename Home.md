@@ -25,8 +25,8 @@ Please see the [read me](https://github.com/yakyak/yakyak/blob/master/README.md)
 Install with [Homebrew](http://brew.sh/):
 
 ```
-brew tap caskroom/cask
-brew cask install yakyak
+brew tap homebrew/cask
+brew install --cask yakyak
 ```
 
 ### Add to Application Menu ###
@@ -67,7 +67,7 @@ Install [NotoColorEmoji](https://www.google.com/get/noto/help/install/) to suppo
 
 Homebrew installation method: 
 ```
-brew tap caskroom/fonts
+brew tap homebrew/cask-fonts
 brew cask install font-noto-color-emoji
 ```
 
