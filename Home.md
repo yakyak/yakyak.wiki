@@ -99,6 +99,18 @@ yaourt -S yakyak-git ttf-emojione-color
 
 See the [Contributing](Contributing) page for more information.
 
+### Releasing a new version
+
+The code should be tagged with v<Major>.<Minor>.<Patch> on the repository
+
+[travis-ci.org/github/yakyak/yakyak](https://travis-ci.org/github/yakyak/yakyak/builds) will automatically build it and deploy to github under the same tag.
+
+For release, remove _pre-release_ tick on the github release page.
+
+#### Beta testing
+
+Yakyak uses a rolling beta release as it will be updated continuously with new code avoiding having numbered releases. This will allow for more rapid testing from users and avoid cluttering the releases page.
+
 ### Debugging 🐛
 
 #### UI/Frontend
