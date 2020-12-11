@@ -101,7 +101,7 @@ See the [Contributing](Contributing) page for more information.
 
 ### Releasing a new version
 
-The code should be tagged with v<Major>.<Minor>.<Patch> on the repository
+The code should be tagged with v\<Major\>.\<Minor\>.\<Patch\> on the repository
 
 [travis-ci.org/github/yakyak/yakyak](https://travis-ci.org/github/yakyak/yakyak/builds) will automatically build it and deploy to github under the same tag.
 
