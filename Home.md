@@ -18,7 +18,8 @@
 
 ## Installation
 
-Please see the [read me](https://github.com/yakyak/yakyak/blob/master/README.md) for how to install in Windows, Mac OS X and Linux. An alternative method for Mac OS X is described below
+Please see the [read me](https://github.com/yakyak/yakyak/blob/master/README.md) for how to install in Windows, Mac OS X and Linux. <!-- readme no longer has instructions this needs fixing -->
+An alternative method for Mac OS X is described below.
 
 ### macOS (alternative)
 
@@ -47,7 +48,7 @@ Exec=<path to yakyak executable>
 Terminal=false
 Type=Application
 X-GNOME-Autostart-enabled=true
-Icon=<path to logo file, e.g. <yakyak dir>/resources/app/icons/yakyak-logo.svg>
+Icon=<path to logo file, e.g. <yakyak dir>/resources/app.asar.unpacked/icons/yakyak-logo.svg>
 Name[en_US]=YakYak
 Categories=Network;WebBrowser;
 StartupWMClass=yakyak
