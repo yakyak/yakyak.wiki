@@ -91,7 +91,7 @@ Specific distribution instructions can be found below.
 Install and get more emoji
 
 ```bash
-yaourt -S yakyak-git ttf-emojione-color
+yay -S yakyak-git ttf-emojione-color
 ```
 
 ## Developers
